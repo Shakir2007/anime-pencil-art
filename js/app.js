@@ -85,6 +85,7 @@
 
   function injectBanner(container, key, width, height, scriptUrl) {
     container.innerHTML = '';
+    container.classList.add('active');
     const optScript = document.createElement('script');
     optScript.textContent = `atOptions = { 'key': '${key}', 'format': 'iframe', 'height': ${height}, 'width': ${width}, 'params': {} };`;
     const invokeScript = document.createElement('script');
@@ -94,12 +95,22 @@
   }
 
   // --- 4K Download with Adsterra Direct Link ---
-  function trigger4KDownload(artwork) {
-    const cfg = window.ADSTERRA_CONFIG || {};
-    if (cfg.directLinkUrl) {
-      window.open(cfg.directLinkUrl, '_blank', 'noopener');
+  let toastTimer = null;
+  function showDownloadToast(msg) {
+    let toast = document.getElementById('downloadToast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.id = 'downloadToast';
+      toast.className = 'download-toast';
+      document.body.appendChild(toast);
     }
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+  }
 
+  function startFileDownload(artwork) {
     const link = document.createElement('a');
     link.href = artwork.download4kUrl || artwork.webUrl;
     const safeName = (artwork.title || 'anime-pencil-art')
@@ -109,6 +120,18 @@
     document.body.appendChild(link);
     link.click();
     link.remove();
+  }
+
+  function trigger4KDownload(artwork) {
+    const cfg = window.ADSTERRA_CONFIG || {};
+    if (cfg.directLinkUrl) {
+      window.open(cfg.directLinkUrl, '_blank', 'noopener');
+      showDownloadToast('Preparing your 4K Upscaled WebP download...');
+      setTimeout(() => startFileDownload(artwork), 1200);
+    } else {
+      showDownloadToast('Downloading 4K Upscaled WebP...');
+      startFileDownload(artwork);
+    }
   }
 
   // --- Lazy Loader ---
@@ -170,6 +193,24 @@
       card.querySelector('.download-btn').addEventListener('click', () => trigger4KDownload(art));
 
       galleryGrid.appendChild(card);
+
+      // Insert In-Grid Adsterra Native Banner after 5th card (only when configured)
+      if (idx === 4 && pageItems.length > 5) {
+        const cfg = window.ADSTERRA_CONFIG || {};
+        if (cfg.nativeBanner && cfg.nativeBanner.containerId && cfg.nativeBanner.scriptUrl) {
+          const nativeSlot = document.createElement('div');
+          nativeSlot.className = 'ad-native-card';
+          const inner = document.createElement('div');
+          inner.id = cfg.nativeBanner.containerId;
+          const s = document.createElement('script');
+          s.async = true;
+          s.setAttribute('data-cfasync', 'false');
+          s.src = cfg.nativeBanner.scriptUrl;
+          nativeSlot.appendChild(s);
+          nativeSlot.appendChild(inner);
+          galleryGrid.appendChild(nativeSlot);
+        }
+      }
     });
 
     renderPagination(totalPages);

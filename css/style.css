@@ -113,10 +113,14 @@ html, body {
 /* Ad Slots */
 .ad-slot {
   margin: 22px auto;
-  display: flex;
+  display: none;
   justify-content: center;
   align-items: center;
   min-height: 60px;
+}
+
+.ad-slot.active {
+  display: flex;
 }
 
 .ad-placeholder {
@@ -288,6 +292,44 @@ html, body {
   text-align: center;
   color: var(--muted);
   font-size: 0.82rem;
+}
+
+.ad-native-card {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.8rem;
+  min-height: 70px;
+}
+
+.download-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #181b23;
+  color: var(--text);
+  border: 1px solid rgba(232, 179, 73, 0.5);
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  z-index: 200;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.download-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
 
 /* Blurred Lightbox */

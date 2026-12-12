@@ -10,6 +10,7 @@ const PORT = 4000;
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_FILE = path.join(ROOT_DIR, 'data', 'artworks.json');
+const ADS_CONFIG_FILE = path.join(ROOT_DIR, 'js', 'ads-config.js');
 const WEB_DIR = path.join(ROOT_DIR, 'assets', 'artworks', 'web');
 const UHD_DIR = path.join(ROOT_DIR, 'assets', 'artworks', '4k');
 
@@ -68,7 +69,10 @@ app.post('/api/upload', upload.single('image'), async (req, res) => {
       return res.status(400).json({ error: 'No image file provided.' });
     }
 
-    const title = (req.body.title || '').trim() || 'Untitled Anime Pencil Art';
+    const fallbackName = path.basename(req.file.originalname || 'anime-sketch', path.extname(req.file.originalname || ''))
+      .replace(/[-_]+/g, ' ')
+      .trim();
+    const title = (req.body.title || '').trim() || fallbackName || 'Anime Pencil Art';
     const anime = (req.body.anime || '').trim() || 'Original Sketch';
     const tags = (req.body.tags || '')
       .split(',')
@@ -152,8 +156,37 @@ app.delete('/api/artworks/:id', (req, res) => {
   res.json({ ok: true });
 });
 
+app.get('/api/ads-config', (_req, res) => {
+  try {
+    const raw = fs.readFileSync(ADS_CONFIG_FILE, 'utf8');
+    const match = raw.match(/window\.ADSTERRA_CONFIG\s*=\s*(\{[\s\S]*?\});/);
+    if (!match) return res.json({});
+    const cfg = Function(`"use strict"; return (${match[1]});`)();
+    res.json(cfg);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+app.post('/api/ads-config', (req, res) => {
+  try {
+    const cfg = req.body || {};
+    const content = `/**
+ * Adsterra Configuration
+ * ----------------------
+ * Configured via Localhost Admin Panel (http://localhost:4000).
+ */
+window.ADSTERRA_CONFIG = ${JSON.stringify(cfg, null, 2)};
+`;
+    fs.writeFileSync(ADS_CONFIG_FILE, content, 'utf8');
+    res.json({ ok: true });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 app.post('/api/publish', (_req, res) => {
-  const cmd = 'git add assets data && git commit -m "Update anime pencil artworks" && git push';
+  const cmd = 'git add assets data js/ads-config.js && git commit -m "Update anime pencil artworks & ads" && git push';
   exec(cmd, { cwd: ROOT_DIR }, (error, stdout, stderr) => {
     if (error) {
       const combined = `${stdout}\n${stderr}`.trim();

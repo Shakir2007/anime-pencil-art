@@ -160,8 +160,8 @@
 
           <div class="drop-preview" id="previewBox">Image preview</div>
 
-          <label for="titleInput">Design Title</label>
-          <input id="titleInput" type="text" name="title" placeholder="e.g. Gojo Satoru Graphite Sketch" required />
+          <label for="titleInput">Design Title (Optional — auto from filename)</label>
+          <input id="titleInput" type="text" name="title" placeholder="e.g. Gojo Satoru Graphite Sketch" />
 
           <label for="animeInput">Anime / Character</label>
           <input id="animeInput" type="text" name="anime" placeholder="e.g. Jujutsu Kaisen" />
@@ -181,6 +181,61 @@
         <div id="artList" class="art-list"></div>
       </section>
     </div>
+
+    <section class="panel" style="margin-top:24px;">
+      <h2>Adsterra Ads Setup (No-Code Manager)</h2>
+      <p class="sub" style="margin-bottom:14px;">Paste your Adsterra Direct Link, Popunder, Social Bar, and Banner keys/URLs here, save, then click "Publish to GitHub".</p>
+      <form id="adsForm" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px;">
+        <div>
+          <label for="adDirectLink">Download 4K Direct Link URL</label>
+          <input id="adDirectLink" type="text" placeholder="https://www.highperformanceformat.com/..." />
+        </div>
+        <div>
+          <label for="adPopunder">Popunder Script URL</label>
+          <input id="adPopunder" type="text" placeholder="//pl12345678.highperformanceformat.com/..." />
+        </div>
+        <div>
+          <label for="adSocialBar">Social Bar Script URL</label>
+          <input id="adSocialBar" type="text" placeholder="//pl12345678.highperformanceformat.com/..." />
+        </div>
+        <div>
+          <label for="adTopDesktopKey">Top Banner Desktop Key (728×90)</label>
+          <input id="adTopDesktopKey" type="text" placeholder="atOptions key" />
+        </div>
+        <div>
+          <label for="adTopDesktopUrl">Top Banner Desktop Script URL</label>
+          <input id="adTopDesktopUrl" type="text" placeholder="//www.highperformanceformat.com/.../invoke.js" />
+        </div>
+        <div>
+          <label for="adTopMobileKey">Top Banner Mobile Key (320×50)</label>
+          <input id="adTopMobileKey" type="text" placeholder="atOptions key" />
+        </div>
+        <div>
+          <label for="adTopMobileUrl">Top Banner Mobile Script URL</label>
+          <input id="adTopMobileUrl" type="text" placeholder="//www.highperformanceformat.com/.../invoke.js" />
+        </div>
+        <div>
+          <label for="adNativeId">Native Banner Container ID</label>
+          <input id="adNativeId" type="text" placeholder="container-abcdef123456" />
+        </div>
+        <div>
+          <label for="adNativeUrl">Native Banner Script URL</label>
+          <input id="adNativeUrl" type="text" placeholder="//pl12345678.highperformanceformat.com/.../invoke.js" />
+        </div>
+        <div>
+          <label for="adBottomKey">Bottom Banner Key (300×250)</label>
+          <input id="adBottomKey" type="text" placeholder="atOptions key" />
+        </div>
+        <div>
+          <label for="adBottomUrl">Bottom Banner Script URL</label>
+          <input id="adBottomUrl" type="text" placeholder="//www.highperformanceformat.com/.../invoke.js" />
+        </div>
+        <div style="grid-column:1/-1; display:flex; align-items:center; gap:14px; margin-top:6px;">
+          <button type="submit" class="btn btn-primary">Save Adsterra Config</button>
+          <span id="adsStatus" class="status" style="margin-top:0;"></span>
+        </div>
+      </form>
+    </section>
   </div>
 
   <script>
@@ -284,6 +339,64 @@
     });
 
     loadArtworks();
+
+    // Adsterra Config Manager
+    const adsForm = document.getElementById('adsForm');
+    const adsStatus = document.getElementById('adsStatus');
+
+    async function loadAdsConfig() {
+      const res = await fetch('/api/ads-config');
+      if (!res.ok) return;
+      const cfg = await res.json();
+      document.getElementById('adDirectLink').value = cfg.directLinkUrl || '';
+      document.getElementById('adPopunder').value = cfg.popunderScriptUrl || '';
+      document.getElementById('adSocialBar').value = cfg.socialBarScriptUrl || '';
+      document.getElementById('adTopDesktopKey').value = cfg.topBanner?.desktopKey || '';
+      document.getElementById('adTopDesktopUrl').value = cfg.topBanner?.desktopScriptUrl || '';
+      document.getElementById('adTopMobileKey').value = cfg.topBanner?.mobileKey || '';
+      document.getElementById('adTopMobileUrl').value = cfg.topBanner?.mobileScriptUrl || '';
+      document.getElementById('adNativeId').value = cfg.nativeBanner?.containerId || '';
+      document.getElementById('adNativeUrl').value = cfg.nativeBanner?.scriptUrl || '';
+      document.getElementById('adBottomKey').value = cfg.bottomBanner?.key || '';
+      document.getElementById('adBottomUrl').value = cfg.bottomBanner?.scriptUrl || '';
+    }
+
+    adsForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const payload = {
+        directLinkUrl: document.getElementById('adDirectLink').value.trim(),
+        popunderScriptUrl: document.getElementById('adPopunder').value.trim(),
+        socialBarScriptUrl: document.getElementById('adSocialBar').value.trim(),
+        topBanner: {
+          desktopKey: document.getElementById('adTopDesktopKey').value.trim(),
+          desktopScriptUrl: document.getElementById('adTopDesktopUrl').value.trim(),
+          mobileKey: document.getElementById('adTopMobileKey').value.trim(),
+          mobileScriptUrl: document.getElementById('adTopMobileUrl').value.trim(),
+        },
+        nativeBanner: {
+          containerId: document.getElementById('adNativeId').value.trim(),
+          scriptUrl: document.getElementById('adNativeUrl').value.trim(),
+        },
+        bottomBanner: {
+          key: document.getElementById('adBottomKey').value.trim(),
+          width: 300,
+          height: 250,
+          scriptUrl: document.getElementById('adBottomUrl').value.trim(),
+        },
+      };
+      const res = await fetch('/api/ads-config', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (res.ok) {
+        showStatus(adsStatus, 'Adsterra config saved to js/ads-config.js!');
+      } else {
+        showStatus(adsStatus, 'Failed to save Adsterra config.', true);
+      }
+    });
+
+    loadAdsConfig();
   </script>
 </body>
 </html>
