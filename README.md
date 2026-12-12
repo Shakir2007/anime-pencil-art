@@ -1,4 +1,4 @@
-# KuroSketch — Anime Pencil Art 4K Collection
+# AnimeSketch — Anime Pencil Art 4K Collection
 
 A fast, static WebP anime pencil art gallery designed for **GitHub + Cloudflare Pages**, paired with a **completely standalone localhost admin panel** for uploading, converting to WebP, and 4K-upscaling designs.
 

@@ -1,4 +1,4 @@
-# KuroSketch — Anime Pencil Art 4K Collection
+# AnimeSketch — Anime Pencil Art 4K Collection
 
 > A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads.
 
