@@ -1,0 +1,14 @@
+# KuroSketch — Anime Pencil Art 4K Collection
+
+> A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads.
+
+## Website
+- Main Gallery: https://pencilart.quantamnetpro.com/
+- Sitemap: https://pencilart.quantamnetpro.com/sitemap.xml
+- Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
+
+## Content & Features
+- **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
+- **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
+- **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart download.
