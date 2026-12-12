@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>KuroSketch — Anime Pencil Art 4K Collection</title>
+  <meta name="description" content="Curated anime pencil art and graphite sketch collection in crisp WebP & 4K upscaled resolution." />
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark">鉛筆</span>
+        <div>
+          <h1>KuroSketch</h1>
+          <p class="tagline">Anime Pencil Art • 4K Upscaled WebP</p>
+        </div>
+      </a>
+      <div class="header-tools">
+        <input id="searchInput" type="search" placeholder="Search anime or sketch..." aria-label="Search artworks" />
+        <span id="totalBadge" class="total-badge">0 Designs</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top Adsterra Banner Slot -->
+    <section class="ad-slot ad-banner-top" id="topBannerSlot" aria-label="Advertisement">
+      <div class="ad-placeholder">Adsterra Banner Slot (728×90 / 320×50) — Configure in <code>js/ads-config.js</code></div>
+    </section>
+
+    <!-- Gallery Grid (10 items per page) -->
+    <section id="galleryGrid" class="gallery-grid" aria-live="polite"></section>
+
+    <!-- Bottom Adsterra Banner Slot -->
+    <section class="ad-slot ad-banner-bottom" id="bottomBannerSlot" aria-label="Advertisement">
+      <div class="ad-placeholder">Adsterra Banner Slot (300×250) — Configure in <code>js/ads-config.js</code></div>
+    </section>
+
+    <!-- Pagination -->
+    <nav id="pagination" class="pagination" aria-label="Gallery pages"></nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>KuroSketch Anime Pencil Art Collection • Powered by WebP Lazy Loading &amp; 4K Upscaling</p>
+    </div>
+  </footer>
+
+  <!-- Blurred Lightbox Modal with 2-Finger Pinch Zoom & 1-Finger Pan/Swipe -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Artwork Viewer">
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span id="lbTitle" class="lb-title"></span>
+        <span id="lbSub" class="lb-sub"></span>
+      </div>
+      <div class="lightbox-controls">
+        <button id="zoomOutBtn" class="lb-btn" title="Zoom Out" aria-label="Zoom Out">−</button>
+        <span id="zoomLevel" class="zoom-label">100%</span>
+        <button id="zoomInBtn" class="lb-btn" title="Zoom In" aria-label="Zoom In">+</button>
+        <button id="zoomResetBtn" class="lb-btn" title="Reset Zoom">Reset</button>
+        <button id="lbDownloadBtn" class="lb-btn lb-download">Download 4K</button>
+        <button id="lbCloseBtn" class="lb-btn lb-close" title="Close" aria-label="Close">✕</button>
+      </div>
+    </div>
+
+    <button id="lbPrevBtn" class="lb-nav lb-prev" aria-label="Previous artwork">‹</button>
+    <div id="lbStage" class="lb-stage">
+      <img id="lbImage" src="" alt="" draggable="false" />
+    </div>
+    <button id="lbNextBtn" class="lb-nav lb-next" aria-label="Next artwork">›</button>
+
+    <div class="lightbox-hint">
+      Pinch with 2 fingers or scroll to zoom • Drag with 1 finger to pan left/right • Swipe at 1× to switch
+    </div>
+  </div>
+
+  <script src="js/ads-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

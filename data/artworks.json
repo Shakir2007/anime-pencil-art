@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ronin-samurai-graphite",
+    "title": "Ronin Samurai Over-Shoulder",
+    "anime": "Original Samurai",
+    "tags": [
+      "samurai",
+      "pencil",
+      "crosshatch",
+      "4k"
+    ],
+    "webUrl": "assets/artworks/web/ronin-samurai-graphite.webp",
+    "download4kUrl": "assets/artworks/4k/ronin-samurai-graphite-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1628,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:35:02.593Z"
+  },
+  {
+    "id": "wind-scarf-anime-girl",
+    "title": "Wind-Swept Scarf Portrait",
+    "anime": "Original Anime",
+    "tags": [
+      "portrait",
+      "pencil",
+      "girl",
+      "4k"
+    ],
+    "webUrl": "assets/artworks/web/wind-scarf-anime-girl.webp",
+    "download4kUrl": "assets/artworks/4k/wind-scarf-anime-girl-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1270,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:35:08.510Z"
+  },
+  {
+    "id": "crimson-blade-sketch",
+    "title": "Crimson Blade Sketch",
+    "anime": "Demon Slayer",
+    "tags": [
+      "katana",
+      "pencil",
+      "action"
+    ],
+    "webUrl": "assets/artworks/web/crimson-blade-sketch.webp",
+    "download4kUrl": "assets/artworks/4k/crimson-blade-sketch-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 524,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:35:33.645Z"
+  },
+  {
+    "id": "hollow-mask-study",
+    "title": "Hollow Mask Study",
+    "anime": "Bleach",
+    "tags": [
+      "mask",
+      "graphite",
+      "shading"
+    ],
+    "webUrl": "assets/artworks/web/hollow-mask-study.webp",
+    "download4kUrl": "assets/artworks/4k/hollow-mask-study-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 568,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:35:54.619Z"
+  },
+  {
+    "id": "moonlit-shinobi",
+    "title": "Moonlit Shinobi",
+    "anime": "Naruto",
+    "tags": [
+      "shinobi",
+      "sketch",
+      "monochrome"
+    ],
+    "webUrl": "assets/artworks/web/moonlit-shinobi.webp",
+    "download4kUrl": "assets/artworks/4k/moonlit-shinobi-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 505,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:36:09.097Z"
+  },
+  {
+    "id": "infinite-void-gaze",
+    "title": "Infinite Void Gaze",
+    "anime": "Jujutsu Kaisen",
+    "tags": [
+      "eyes",
+      "pencil",
+      "portrait"
+    ],
+    "webUrl": "assets/artworks/web/infinite-void-gaze.webp",
+    "download4kUrl": "assets/artworks/4k/infinite-void-gaze-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 605,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:36:22.572Z"
+  },
+  {
+    "id": "titan-wall-silhouette",
+    "title": "Titan Wall Silhouette",
+    "anime": "Attack on Titan",
+    "tags": [
+      "charcoal",
+      "dramatic"
+    ],
+    "webUrl": "assets/artworks/web/titan-wall-silhouette.webp",
+    "download4kUrl": "assets/artworks/4k/titan-wall-silhouette-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 537,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:36:38.522Z"
+  },
+  {
+    "id": "alchemy-circle-hand",
+    "title": "Alchemy Circle Hand",
+    "anime": "Fullmetal Alchemist",
+    "tags": [
+      "lineart",
+      "pencil"
+    ],
+    "webUrl": "assets/artworks/web/alchemy-circle-hand.webp",
+    "download4kUrl": "assets/artworks/4k/alchemy-circle-hand-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 477,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:36:51.242Z"
+  },
+  {
+    "id": "straw-hat-horizon",
+    "title": "Straw Hat Horizon",
+    "anime": "One Piece",
+    "tags": [
+      "hat",
+      "sketch",
+      "adventure"
+    ],
+    "webUrl": "assets/artworks/web/straw-hat-horizon.webp",
+    "download4kUrl": "assets/artworks/4k/straw-hat-horizon-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 278,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:37:03.005Z"
+  },
+  {
+    "id": "cyberpunk-netrunner",
+    "title": "Cyberpunk Netrunner",
+    "anime": "Edgerunners",
+    "tags": [
+      "neon-pencil",
+      "portrait"
+    ],
+    "webUrl": "assets/artworks/web/cyberpunk-netrunner.webp",
+    "download4kUrl": "assets/artworks/4k/cyberpunk-netrunner-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 494,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:37:14.531Z"
+  },
+  {
+    "id": "chainsaw-devil-lineart",
+    "title": "Chainsaw Devil Lineart",
+    "anime": "Chainsaw Man",
+    "tags": [
+      "ink-pencil",
+      "intense"
+    ],
+    "webUrl": "assets/artworks/web/chainsaw-devil-lineart.webp",
+    "download4kUrl": "assets/artworks/4k/chainsaw-devil-lineart-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 447,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:37:25.814Z"
+  },
+  {
+    "id": "spirit-fox-whisper",
+    "title": "Spirit Fox Whisper",
+    "anime": "Natsume Yuujinchou",
+    "tags": [
+      "soft-shading",
+      "fox"
+    ],
+    "webUrl": "assets/artworks/web/spirit-fox-whisper.webp",
+    "download4kUrl": "assets/artworks/4k/spirit-fox-whisper-4k.webp",
+    "webWidth": 900,
+    "webHeight": 1200,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 527,
+    "upscaled": true,
+    "createdAt": "2026-12-12T14:37:36.636Z"
+  }
+]
