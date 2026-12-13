@@ -1,42 +1,92 @@
-﻿[
-    {
-        "id":  "ronin-samurai-graphite",
-        "title":  "Ronin Samurai Over-Shoulder",
-        "anime":  "Original Samurai",
-        "tags":  [
-                     "samurai",
-                     "pencil",
-                     "crosshatch",
-                     "4k"
-                 ],
-        "webUrl":  "assets/artworks/web/ronin-samurai-graphite.webp",
-        "download4kUrl":  "assets/artworks/4k/ronin-samurai-graphite-4k.webp",
-        "webWidth":  864,
-        "webHeight":  1152,
-        "uhdWidth":  2880,
-        "uhdHeight":  3840,
-        "uhdSizeKB":  1628,
-        "upscaled":  true,
-        "createdAt":  "2026-12-12T14:35:02.593Z"
-    },
-    {
-        "id":  "wind-scarf-anime-girl",
-        "title":  "Wind-Swept Scarf Portrait",
-        "anime":  "Original Anime",
-        "tags":  [
-                     "portrait",
-                     "pencil",
-                     "girl",
-                     "4k"
-                 ],
-        "webUrl":  "assets/artworks/web/wind-scarf-anime-girl.webp",
-        "download4kUrl":  "assets/artworks/4k/wind-scarf-anime-girl-4k.webp",
-        "webWidth":  864,
-        "webHeight":  1152,
-        "uhdWidth":  2880,
-        "uhdHeight":  3840,
-        "uhdSizeKB":  1270,
-        "upscaled":  true,
-        "createdAt":  "2026-12-12T14:35:08.510Z"
-    }
+[
+  {
+    "id": "naruto-uzumaki-mxlw5duw",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw5duw.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw5duw-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 893,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:40:18.630Z"
+  },
+  {
+    "id": "naruto-uzumaki-mxlw4o77",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw4o77.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw4o77-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 911,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:39:45.411Z"
+  },
+  {
+    "id": "naruto-uzumaki-mxlw4bcv",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw4bcv.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw4bcv-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1053,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:39:28.621Z"
+  },
+  {
+    "id": "naruto-uzumaki-mxlw400o",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw400o.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw400o-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1572,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:39:14.415Z"
+  },
+  {
+    "id": "naruto-uzumaki-mxlw3qvt",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw3qvt.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw3qvt-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1215,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:39:02.309Z"
+  },
+  {
+    "id": "naruto-uzumaki-mxlw36br",
+    "title": "Naruto Uzumaki",
+    "anime": "Naruto Uzumaki",
+    "tags": [],
+    "webUrl": "assets/artworks/web/naruto-uzumaki-mxlw36br.webp",
+    "download4kUrl": "assets/artworks/4k/naruto-uzumaki-mxlw36br-4k.webp",
+    "webWidth": 864,
+    "webHeight": 1152,
+    "uhdWidth": 2880,
+    "uhdHeight": 3840,
+    "uhdSizeKB": 1228,
+    "upscaled": true,
+    "createdAt": "2026-12-13T13:38:35.846Z"
+  }
 ]
