@@ -146,7 +146,10 @@
         <h1>Anime Pencil Art — Admin <span class="badge">Localhost Only</span></h1>
         <p class="sub">Standalone uploader: auto-converts to WebP + upscales to 4K (3840px). Completely isolated from the public site.</p>
       </div>
-      <button id="publishBtn" class="btn btn-publish">Publish to GitHub</button>
+      <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+        <span id="syncPill" class="badge" style="margin-left:0;">Checking sync...</span>
+        <button id="publishBtn" class="btn btn-publish">Publish to GitHub</button>
+      </div>
     </header>
 
     <div id="globalStatus" class="status"></div>
@@ -246,8 +249,33 @@
     const uploadStatus = document.getElementById('uploadStatus');
     const globalStatus = document.getElementById('globalStatus');
     const publishBtn = document.getElementById('publishBtn');
+    const syncPill = document.getElementById('syncPill');
     const artList = document.getElementById('artList');
     const countSpan = document.getElementById('countSpan');
+
+    async function refreshSyncStatus() {
+      try {
+        const res = await fetch('/api/sync-status');
+        const st = await res.json();
+        if (st.pendingCount === 0) {
+          syncPill.textContent = 'All Synced (Nothing pending)';
+          syncPill.style.color = '#6ee7b7';
+          syncPill.style.borderColor = 'rgba(16,185,129,0.4)';
+          syncPill.style.background = 'rgba(16,185,129,0.12)';
+          publishBtn.disabled = true;
+        } else {
+          const parts = [];
+          if (st.added) parts.push(`${st.added} new`);
+          if (st.modified) parts.push(`${st.modified} updated`);
+          if (st.deleted) parts.push(`${st.deleted} deleted`);
+          syncPill.textContent = `Pending: ${parts.join(', ')}`;
+          syncPill.style.color = '#e5a93c';
+          syncPill.style.borderColor = 'rgba(229,169,60,0.4)';
+          syncPill.style.background = 'rgba(229,169,60,0.14)';
+          publishBtn.disabled = false;
+        }
+      } catch {}
+    }
 
     imageInput.addEventListener('change', () => {
       const file = imageInput.files[0];
@@ -291,7 +319,8 @@
       if (!confirm('Delete this artwork and its 4K file?')) return;
       const res = await fetch(`/api/artworks/${encodeURIComponent(id)}`, { method: 'DELETE' });
       if (res.ok) {
-        loadArtworks();
+        await loadArtworks();
+        await refreshSyncStatus();
       } else {
         alert('Failed to delete artwork.');
       }
@@ -313,6 +342,7 @@
         uploadForm.reset();
         previewBox.innerHTML = 'Image preview';
         await loadArtworks();
+        await refreshSyncStatus();
       } catch (err) {
         showStatus(uploadStatus, err.message, true);
       } finally {
@@ -330,6 +360,7 @@
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Publish failed');
         showStatus(globalStatus, data.message);
+        await refreshSyncStatus();
       } catch (err) {
         showStatus(globalStatus, err.message, true);
       } finally {
@@ -339,6 +370,7 @@
     });
 
     loadArtworks();
+    refreshSyncStatus();
 
     // Adsterra Config Manager
     const adsForm = document.getElementById('adsForm');
@@ -391,6 +423,7 @@
       });
       if (res.ok) {
         showStatus(adsStatus, 'Adsterra config saved to js/ads-config.js!');
+        await refreshSyncStatus();
       } else {
         showStatus(adsStatus, 'Failed to save Adsterra config.', true);
       }

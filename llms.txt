@@ -7,8 +7,19 @@
 - Sitemap: https://pencilart.quantamnetpro.com/sitemap.xml
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
 
+## Featured Artworks (9)
+- Sasuke Uchiha (Sasuke Uchiha) — https://pencilart.quantamnetpro.com/assets/artworks/web/sasuke-uchiha-mxlx9f95.webp
+- Sakura Haruno (Sakura Haruno) — https://pencilart.quantamnetpro.com/assets/artworks/web/sakura-haruno-mxlx54ap.webp
+- Sakura Haruno (Sakura Haruno) — https://pencilart.quantamnetpro.com/assets/artworks/web/sakura-haruno-mxlx4gv1.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw5duw.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw4o77.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw4bcv.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw400o.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw3qvt.webp
+- Naruto Uzumaki (Naruto Uzumaki) — https://pencilart.quantamnetpro.com/assets/artworks/web/naruto-uzumaki-mxlw36br.webp
+
 ## Content & Features
 - **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
-- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart download.
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, sasuke uchiha, sasuke uchiha pencil art, sasuke uchiha sketch 4k, sasuke uchiha pencil drawing, sakura haruno, sakura haruno pencil art, sakura haruno sketch 4k, sakura haruno pencil drawing, naruto uzumaki, naruto uzumaki pencil art, naruto uzumaki sketch 4k, naruto uzumaki pencil drawing

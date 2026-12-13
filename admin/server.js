@@ -4,6 +4,7 @@ const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 const { exec } = require('child_process');
+const { syncSeoFiles } = require('./seo-sync');
 
 const app = express();
 const PORT = 4000;
@@ -130,6 +131,7 @@ app.post('/api/upload', upload.single('image'), async (req, res) => {
     const list = readArtworks();
     list.unshift(entry);
     writeArtworks(list);
+    syncSeoFiles();
 
     res.json({ ok: true, artwork: entry });
   } catch (err) {
@@ -153,6 +155,7 @@ app.delete('/api/artworks/:id', (req, res) => {
 
   const updated = list.filter((item) => item.id !== id);
   writeArtworks(updated);
+  syncSeoFiles();
   res.json({ ok: true });
 });
 
@@ -185,9 +188,46 @@ window.ADSTERRA_CONFIG = ${JSON.stringify(cfg, null, 2)};
   }
 });
 
-app.post('/api/publish', (_req, res) => {
+const PUBLISH_PATHS = 'assets data js/ads-config.js index.html sitemap.xml llms.txt';
+
+function getGitChanges() {
+  return new Promise((resolve) => {
+    exec(`git status --porcelain ${PUBLISH_PATHS}`, { cwd: ROOT_DIR }, (_err, stdout) => {
+      const lines = String(stdout || '')
+        .split(/\r?\n/)
+        .map((l) => l.trimEnd())
+        .filter(Boolean);
+      let added = 0;
+      let modified = 0;
+      let deleted = 0;
+      for (const l of lines) {
+        const code = l.slice(0, 2);
+        if (code.includes('D')) deleted++;
+        else if (code.includes('?') || code.includes('A')) added++;
+        else modified++;
+      }
+      resolve({ pendingCount: lines.length, added, modified, deleted });
+    });
+  });
+}
+
+app.get('/api/sync-status', async (_req, res) => {
+  const status = await getGitChanges();
+  res.json(status);
+});
+
+app.post('/api/publish', async (_req, res) => {
   const hookFile = path.join(__dirname, '.deploy-hook');
-  const cmd = 'git add assets data js/ads-config.js && git commit -m "Update anime pencil artworks & ads" && git push';
+  const status = await getGitChanges();
+  if (status.pendingCount === 0) {
+    return res.json({
+      ok: true,
+      skipped: true,
+      message: 'Already published! No new uploads, edits, or deletions to push.',
+    });
+  }
+
+  const cmd = `git add -A ${PUBLISH_PATHS} && git commit -m "Sync artworks, deletions & SEO (${status.added} added, ${status.modified} updated, ${status.deleted} removed)" && git push`;
 
   const triggerCloudflareHook = async () => {
     if (!fs.existsSync(hookFile)) return false;
@@ -200,23 +240,14 @@ app.post('/api/publish', (_req, res) => {
   exec(cmd, { cwd: ROOT_DIR }, async (error, stdout, stderr) => {
     if (error) {
       const combined = `${stdout}\n${stderr}`.trim();
-      if (/nothing to commit/i.test(combined)) {
-        const hooked = await triggerCloudflareHook().catch(() => false);
-        return res.json({
-          ok: true,
-          message: hooked
-            ? 'Already up to date on GitHub. Cloudflare deploy triggered!'
-            : 'Already up to date on GitHub.',
-        });
-      }
       return res.status(500).json({ error: combined || error.message });
     }
     const hooked = await triggerCloudflareHook().catch(() => false);
     res.json({
       ok: true,
       message: hooked
-        ? 'Published to GitHub & Cloudflare auto-deploy triggered!'
-        : 'Published to GitHub! Cloudflare/GitHub Pages will update shortly.',
+        ? `Synced (${status.added} added, ${status.modified} updated, ${status.deleted} removed) & Cloudflare auto-deploy triggered!`
+        : `Synced to GitHub (${status.added} added, ${status.modified} updated, ${status.deleted} removed)!`,
     });
   });
 });
