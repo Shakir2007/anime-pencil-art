@@ -186,16 +186,38 @@ window.ADSTERRA_CONFIG = ${JSON.stringify(cfg, null, 2)};
 });
 
 app.post('/api/publish', (_req, res) => {
+  const hookFile = path.join(__dirname, '.deploy-hook');
   const cmd = 'git add assets data js/ads-config.js && git commit -m "Update anime pencil artworks & ads" && git push';
-  exec(cmd, { cwd: ROOT_DIR }, (error, stdout, stderr) => {
+
+  const triggerCloudflareHook = async () => {
+    if (!fs.existsSync(hookFile)) return false;
+    const hookUrl = fs.readFileSync(hookFile, 'utf8').trim();
+    if (!hookUrl) return false;
+    const resp = await fetch(hookUrl, { method: 'POST' });
+    return resp.ok;
+  };
+
+  exec(cmd, { cwd: ROOT_DIR }, async (error, stdout, stderr) => {
     if (error) {
       const combined = `${stdout}\n${stderr}`.trim();
       if (/nothing to commit/i.test(combined)) {
-        return res.json({ ok: true, message: 'Already up to date on GitHub.' });
+        const hooked = await triggerCloudflareHook().catch(() => false);
+        return res.json({
+          ok: true,
+          message: hooked
+            ? 'Already up to date on GitHub. Cloudflare deploy triggered!'
+            : 'Already up to date on GitHub.',
+        });
       }
       return res.status(500).json({ error: combined || error.message });
     }
-    res.json({ ok: true, message: 'Published to GitHub! Cloudflare/GitHub Pages will update shortly.' });
+    const hooked = await triggerCloudflareHook().catch(() => false);
+    res.json({
+      ok: true,
+      message: hooked
+        ? 'Published to GitHub & Cloudflare auto-deploy triggered!'
+        : 'Published to GitHub! Cloudflare/GitHub Pages will update shortly.',
+    });
   });
 });
 

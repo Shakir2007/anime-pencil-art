@@ -1,5 +1,6 @@
 node_modules/
 admin/node_modules/
+admin/.deploy-hook
 .DS_Store
 Thumbs.db
 *.log
