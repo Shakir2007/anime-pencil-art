@@ -18,6 +18,7 @@
   // DOM elements
   const galleryGrid = document.getElementById('galleryGrid');
   const paginationEl = document.getElementById('pagination');
+  const popularBarEl = document.getElementById('popularBar');
   const searchInput = document.getElementById('searchInput');
   const totalBadge = document.getElementById('totalBadge');
 
@@ -122,10 +123,97 @@
     link.remove();
   }
 
+  // --- Popular Tracking (Supabase) ---
+  let lastTrackedSearch = '';
+  let searchTrackTimer = null;
+
+  function getSupabaseHeaders() {
+    const cfg = window.SUPABASE_CONFIG || {};
+    if (!cfg.url || !cfg.publishableKey) return null;
+    return {
+      'Content-Type': 'application/json',
+      apikey: cfg.publishableKey,
+      Authorization: `Bearer ${cfg.publishableKey}`,
+    };
+  }
+
+  async function trackPopular(term, kind) {
+    const cfg = window.SUPABASE_CONFIG || {};
+    const headers = getSupabaseHeaders();
+    const clean = String(term || '').trim().replace(/\s+/g, ' ');
+    if (!headers || clean.length < 2 || clean.length > 40) return;
+    try {
+      await fetch(`${cfg.url}/rest/v1/rpc/track_popular`, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({ p_term: clean, p_kind: kind }),
+        keepalive: true,
+      });
+    } catch (_) {
+      // Never break user actions if tracking request fails
+    }
+  }
+
+  async function loadPopularTerms() {
+    if (!popularBarEl) return;
+    const cfg = window.SUPABASE_CONFIG || {};
+    const headers = getSupabaseHeaders();
+    if (!headers) return;
+    try {
+      const url = `${cfg.url}/rest/v1/popular_stats?select=term,display_name,search_count,download_count&order=download_count.desc,search_count.desc,updated_at.desc&limit=8`;
+      const res = await fetch(url, { headers });
+      if (!res.ok) return;
+      const rows = await res.json();
+      if (!Array.isArray(rows) || rows.length === 0) {
+        popularBarEl.hidden = true;
+        return;
+      }
+      renderPopularBar(rows);
+    } catch (_) {
+      popularBarEl.hidden = true;
+    }
+  }
+
+  function renderPopularBar(rows) {
+    if (!popularBarEl) return;
+    const activeQ = (searchInput.value || '').trim().toLowerCase();
+    popularBarEl.innerHTML = `<span class="popular-label">🔥 Popular:</span>`;
+    rows.forEach((row) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `popular-chip${activeQ && activeQ === (row.term || '').toLowerCase() ? ' active' : ''}`;
+      btn.textContent = row.display_name || row.term;
+      btn.addEventListener('click', () => {
+        const nextVal = row.display_name || row.term;
+        searchInput.value = nextVal;
+        applySearchFilter(true);
+        trackPopular(nextVal, 'search');
+        galleryGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      popularBarEl.appendChild(btn);
+    });
+    popularBarEl.hidden = false;
+  }
+
+  function scheduleSearchTrack(raw) {
+    clearTimeout(searchTrackTimer);
+    const clean = raw.trim().replace(/\s+/g, ' ');
+    if (clean.length < 2 || filteredArtworks.length === 0) return;
+    const normalized = clean.toLowerCase();
+    if (normalized === lastTrackedSearch) return;
+    searchTrackTimer = setTimeout(() => {
+      if (searchInput.value.trim().toLowerCase() === normalized && filteredArtworks.length > 0) {
+        lastTrackedSearch = normalized;
+        trackPopular(clean, 'search');
+      }
+    }, 1500);
+  }
+
   function trigger4KDownload(artwork) {
     const cfg = window.ADSTERRA_CONFIG || {};
     showDownloadToast('Downloading 4K Upscaled WebP...');
     startFileDownload(artwork);
+    trackPopular(artwork.anime || artwork.title, 'download');
     if (cfg.directLinkUrl) {
       window.open(cfg.directLinkUrl, '_blank', 'noopener');
       window.focus();
@@ -452,14 +540,29 @@
         window.history.replaceState(null, '', nextUrl);
       }
     }
+
+    if (popularBarEl && !popularBarEl.hidden) {
+      popularBarEl.querySelectorAll('.popular-chip').forEach((chip) => {
+        chip.classList.toggle('active', q && chip.textContent.trim().toLowerCase() === q);
+      });
+    }
   }
 
-  searchInput.addEventListener('input', () => applySearchFilter(true));
+  searchInput.addEventListener('input', () => {
+    applySearchFilter(true);
+    scheduleSearchTrack(searchInput.value);
+  });
   searchInput.addEventListener('search', () => applySearchFilter(true));
   searchInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
       e.preventDefault();
       applySearchFilter(true);
+      const raw = searchInput.value.trim().replace(/\s+/g, ' ');
+      if (raw.length >= 2 && filteredArtworks.length > 0 && raw.toLowerCase() !== lastTrackedSearch) {
+        clearTimeout(searchTrackTimer);
+        lastTrackedSearch = raw.toLowerCase();
+        trackPopular(raw, 'search');
+      }
       searchInput.blur();
       galleryGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
@@ -489,6 +592,7 @@
         filteredArtworks = [...allArtworks];
         renderPage(1);
       }
+      loadPopularTerms();
     } catch (err) {
       galleryGrid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:#fca5a5;">Failed to load artworks.json</p>';
     }
