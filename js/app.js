@@ -124,13 +124,11 @@
 
   function trigger4KDownload(artwork) {
     const cfg = window.ADSTERRA_CONFIG || {};
+    showDownloadToast('Downloading 4K Upscaled WebP...');
+    startFileDownload(artwork);
     if (cfg.directLinkUrl) {
       window.open(cfg.directLinkUrl, '_blank', 'noopener');
-      showDownloadToast('Preparing your 4K Upscaled WebP download...');
-      setTimeout(() => startFileDownload(artwork), 1200);
-    } else {
-      showDownloadToast('Downloading 4K Upscaled WebP...');
-      startFileDownload(artwork);
+      window.focus();
     }
   }
 
@@ -423,8 +421,22 @@
   });
 
   // Search filter
-  searchInput.addEventListener('input', () => {
-    const q = searchInput.value.trim().toLowerCase();
+  function getInitialSearchQuery() {
+    const params = new URLSearchParams(window.location.search);
+    const qParam = params.get('q');
+    if (qParam) return qParam.trim();
+
+    const path = decodeURIComponent(window.location.pathname || '')
+      .replace(/^\/+|\/+$/g, '');
+    if (path && path.toLowerCase() !== 'index.html' && !path.includes('.')) {
+      return path.replace(/-/g, ' ').trim();
+    }
+    return '';
+  }
+
+  function applySearchFilter(syncUrl = true) {
+    const raw = searchInput.value.trim();
+    const q = raw.toLowerCase();
     filteredArtworks = !q
       ? [...allArtworks]
       : allArtworks.filter((a) =>
@@ -433,6 +445,24 @@
           (a.tags || []).some((t) => t.toLowerCase().includes(q))
         );
     renderPage(1);
+
+    if (syncUrl && window.history && window.history.replaceState) {
+      const nextUrl = raw ? `/${encodeURIComponent(raw)}` : '/';
+      if (window.location.pathname !== nextUrl || window.location.search) {
+        window.history.replaceState(null, '', nextUrl);
+      }
+    }
+  }
+
+  searchInput.addEventListener('input', () => applySearchFilter(true));
+  searchInput.addEventListener('search', () => applySearchFilter(true));
+  searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      applySearchFilter(true);
+      searchInput.blur();
+      galleryGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   });
 
   function escapeHtml(str) {
@@ -449,10 +479,16 @@
   async function init() {
     initAdsterra();
     try {
-      const res = await fetch('data/artworks.json', { cache: 'no-cache' });
+      const res = await fetch('/data/artworks.json', { cache: 'no-cache' });
       allArtworks = await res.json();
-      filteredArtworks = [...allArtworks];
-      renderPage(1);
+      const initialQuery = getInitialSearchQuery();
+      if (initialQuery) {
+        searchInput.value = initialQuery;
+        applySearchFilter(false);
+      } else {
+        filteredArtworks = [...allArtworks];
+        renderPage(1);
+      }
     } catch (err) {
       galleryGrid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:#fca5a5;">Failed to load artworks.json</p>';
     }
