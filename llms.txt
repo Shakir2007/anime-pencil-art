@@ -7,7 +7,17 @@
 - Sitemap: https://pencilart.quantamnetpro.com/sitemap.xml
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
 
-## Featured Artworks (22)
+## Featured Artworks (32)
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocv731.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocumkq.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxoctuqp.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocrmmx.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocr1z5.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxococrx.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocnw2z.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocng9z.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocm03e.webp
+- Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxoclfwr.webp
 - Kakashi Hatake (Kakashi Hatake) — https://pencilart.quantamnetpro.com/assets/artworks/web/kakashi-hatake-mxmqlp5t.webp
 - Kakashi Hatake (Kakashi Hatake) — https://pencilart.quantamnetpro.com/assets/artworks/web/kakashi-hatake-mxmqlaj9.webp
 - Kakashi Hatake (Kakashi Hatake) — https://pencilart.quantamnetpro.com/assets/artworks/web/kakashi-hatake-mxmqkwi4.webp
@@ -35,4 +45,4 @@
 - **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
-- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, kakashi hatake, kakashi hatake pencil art, kakashi hatake sketch 4k, kakashi hatake pencil drawing, hinata hyūga, hinata hyūga pencil art, hinata hyūga sketch 4k, hinata hyūga pencil drawing, sasuke uchiha, sasuke uchiha pencil art, sasuke uchiha sketch 4k, sasuke uchiha pencil drawing, sakura haruno, sakura haruno pencil art, sakura haruno sketch 4k, sakura haruno pencil drawing, naruto uzumaki, naruto uzumaki pencil art, naruto uzumaki sketch 4k, naruto uzumaki pencil drawing
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, queen medusa (btth), queen medusa (btth) pencil art, queen medusa (btth) sketch 4k, queen medusa (btth) pencil drawing, battle through the heavens, kakashi hatake, kakashi hatake pencil art, kakashi hatake sketch 4k, kakashi hatake pencil drawing, hinata hyūga, hinata hyūga pencil art, hinata hyūga sketch 4k, hinata hyūga pencil drawing, sasuke uchiha, sasuke uchiha pencil art, sasuke uchiha sketch 4k, sasuke uchiha pencil drawing, sakura haruno, sakura haruno pencil art, sakura haruno sketch 4k, sakura haruno pencil drawing, naruto uzumaki, naruto uzumaki pencil art, naruto uzumaki sketch 4k, naruto uzumaki pencil drawing
