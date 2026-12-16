@@ -285,10 +285,59 @@ html, body {
 
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: 24px 0;
-  text-align: center;
+  padding: 22px 0;
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 0.85rem;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.footer-brand img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.footer-credit {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.qnp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 185, 66, 0.45);
+  color: #f5b942;
+  text-decoration: none;
+  font-size: 0.78rem;
+  line-height: 1;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.qnp-link:hover {
+  background: #f5b942;
+  color: #111318;
 }
 
 .ad-native-card {
