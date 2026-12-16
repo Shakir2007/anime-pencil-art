@@ -8,7 +8,19 @@
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
 - Powered by: QuantamNetPro (https://quantamnetpro.com/)
 
-## Featured Artworks (40)
+## Featured Artworks (52)
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfos1h.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfm7uz.webp
+- Little Xiao Yan (Little Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/little-xiao-yan-mxqfl5bl.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfjtva.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfj6wd.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfins9.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfi6r2.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfhnp0.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfh7bs.webp
+- Xiao Yan (Xiao Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-mxqfgpxw.webp
+- Yao Chen (Yao Chen / Yao Lao) — https://pencilart.quantamnetpro.com/assets/artworks/web/yao-chen-mxqffs9k.webp
+- Yun Yun (Yun Yun) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-yun-mxqfem3o.webp
 - Little Xiao Yan & Yao Chen (Little Xiao Yan & Yao Chen) — https://pencilart.quantamnetpro.com/assets/artworks/web/little-xiao-yan-yao-chen-mxqf8gna.webp
 - Yao Chen (Yao Chen) — https://pencilart.quantamnetpro.com/assets/artworks/web/yao-chen-mxqf77n7.webp
 - Xiao Yan & Yao Lao (Xiao Yan & Yao Lao) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-yan-yao-lao-mxqf664u.webp
@@ -54,5 +66,5 @@
 - **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
-- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, little xiao yan & yao chen, little xiao yan & yao chen pencil art, little xiao yan & yao chen sketch 4k, little xiao yan & yao chen pencil drawing, battle through the heavens (btth), yao chen, yao chen pencil art, yao chen sketch 4k, yao chen pencil drawing, yao lao / yao chen (btth), xiao yan & yao lao, xiao yan & yao lao pencil art, xiao yan & yao lao sketch 4k, xiao yan & yao lao pencil drawing, xiao yan & yao lao sad moment (btth), yao chen / yao lao (btth), xiao yan & yao chen / yao lao, xiao yan & yao chen / yao lao pencil drawing, battle through the heavens, queen medusa (btth), queen medusa (btth) pencil art, queen medusa (btth) sketch 4k, queen medusa (btth) pencil drawing, kakashi hatake, kakashi hatake pencil art, kakashi hatake sketch 4k, kakashi hatake pencil drawing, hinata hyūga, hinata hyūga pencil art, hinata hyūga sketch 4k, hinata hyūga pencil drawing, sasuke uchiha, sasuke uchiha pencil art
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, xiao yan, xiao yan pencil art, xiao yan sketch 4k, xiao yan pencil drawing, battle through the heavens (btth), little xiao yan, little xiao yan pencil art, little xiao yan sketch 4k, little xiao yan pencil drawing, yao chen, yao chen pencil art, yao chen sketch 4k, yao chen / yao lao, yao chen / yao lao pencil drawing, yun yun, yun yun pencil art, yun yun sketch 4k, yun yun pencil drawing, little xiao yan & yao chen, little xiao yan & yao chen pencil art, little xiao yan & yao chen sketch 4k, little xiao yan & yao chen pencil drawing, yao chen pencil drawing, yao lao / yao chen (btth), xiao yan & yao lao, xiao yan & yao lao pencil art, xiao yan & yao lao sketch 4k, xiao yan & yao lao pencil drawing, xiao yan & yao lao sad moment (btth), yao chen / yao lao (btth), xiao yan & yao chen / yao lao, xiao yan & yao chen / yao lao pencil drawing, battle through the heavens
 - **Powered by**: QuantamNetPro
