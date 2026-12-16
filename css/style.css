@@ -285,7 +285,7 @@ html, body {
 
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: 22px 0;
+  padding: 20px 0;
   color: var(--muted);
   font-size: 0.85rem;
 }
@@ -302,22 +302,32 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: var(--text);
+  color: #f3f4f6;
   text-decoration: none;
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.02em;
+  transition: opacity 0.15s ease;
+}
+
+.footer-brand:hover {
+  opacity: 0.88;
 }
 
 .footer-brand img {
-  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
   object-fit: cover;
+  display: block;
 }
 
 .footer-credit {
   margin: 0;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
+  color: var(--muted);
 }
 
 .qnp-link {
@@ -338,6 +348,13 @@ html, body {
 .qnp-link:hover {
   background: #f5b942;
   color: #111318;
+}
+
+@media (max-width: 640px) {
+  .footer-inner {
+    justify-content: center;
+    text-align: center;
+  }
 }
 
 .ad-native-card {
