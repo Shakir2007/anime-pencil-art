@@ -522,16 +522,37 @@
     return '';
   }
 
+  function getSearchScore(a, q, tokens) {
+    const title = (a.title || '').toLowerCase();
+    const character = (a.character || '').toLowerCase();
+    const anime = (a.anime || '').toLowerCase();
+    const description = (a.description || '').toLowerCase();
+    const tags = Array.isArray(a.tags) ? a.tags.join(' ').toLowerCase() : '';
+    const combined = `${title} ${character} ${anime} ${description} ${tags}`;
+    if (!tokens.every((t) => combined.includes(t))) return 0;
+
+    let score = 1;
+    if (title.includes(q)) score += 10;
+    if (character.includes(q)) score += 8;
+    if (anime.includes(q)) score += 6;
+    if (tags.includes(q)) score += 4;
+    if (description.includes(q)) score += 2;
+    return score;
+  }
+
   function applySearchFilter(syncUrl = true) {
     const raw = searchInput.value.trim();
     const q = raw.toLowerCase();
-    filteredArtworks = !q
-      ? [...allArtworks]
-      : allArtworks.filter((a) =>
-          (a.title || '').toLowerCase().includes(q) ||
-          (a.anime || '').toLowerCase().includes(q) ||
-          (a.tags || []).some((t) => t.toLowerCase().includes(q))
-        );
+    const tokens = q.split(/\s+/).filter(Boolean);
+    if (!tokens.length) {
+      filteredArtworks = [...allArtworks];
+    } else {
+      filteredArtworks = allArtworks
+        .map((a) => ({ item: a, score: getSearchScore(a, q, tokens) }))
+        .filter((entry) => entry.score > 0)
+        .sort((x, y) => y.score - x.score)
+        .map((entry) => entry.item);
+    }
     renderPage(1);
 
     if (syncUrl && window.history && window.history.replaceState) {
