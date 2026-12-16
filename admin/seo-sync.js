@@ -96,18 +96,25 @@ ${imageTags}
     '@graph': [
       {
         '@type': 'Organization',
+        '@id': `${SITE_URL}/#publisher`,
+        name: 'QuantamNetPro',
+        url: 'https://quantamnetpro.com/',
+      },
+      {
+        '@type': 'Organization',
         '@id': `${SITE_URL}/#org`,
         name: 'AnimeSketch',
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/assets/logo.webp`,
+        parentOrganization: { '@id': `${SITE_URL}/#publisher` },
       },
       {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: `${SITE_URL}/`,
         name: 'AnimeSketch — Anime Pencil Art 4K',
-        publisher: { '@id': `${SITE_URL}/#org` },
-        description: 'Curated anime pencil art and graphite sketch collection in WebP & 4K upscaled resolution.',
+        publisher: { '@id': `${SITE_URL}/#publisher` },
+        description: 'Curated anime pencil art and graphite sketch collection in WebP & 4K upscaled resolution. Powered by QuantamNetPro.',
       },
       {
         '@type': 'CollectionPage',
@@ -160,12 +167,13 @@ ${imageTags}
   const artLines = artworks.map((a) => `- ${a.title} (${a.anime}) — ${SITE_URL}/${a.webUrl}`).join('\n');
   const llms = `# AnimeSketch — Anime Pencil Art 4K Collection
 
-> A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads.
+> A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads. Powered by QuantamNetPro.
 
 ## Website
 - Main Gallery: ${SITE_URL}/
 - Sitemap: ${SITE_URL}/sitemap.xml
 - Artwork Manifest (JSON): ${SITE_URL}/data/artworks.json
+- Powered by: QuantamNetPro (https://quantamnetpro.com/)
 
 ## Featured Artworks (${artworks.length})
 ${artLines}
@@ -175,6 +183,7 @@ ${artLines}
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
 - **Keywords**: ${keywordsStr}
+- **Powered by**: QuantamNetPro
 `;
   fs.writeFileSync(LLMS_FILE, llms, 'utf8');
 }

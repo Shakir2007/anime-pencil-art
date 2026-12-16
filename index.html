@@ -34,10 +34,19 @@
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://pencilart.quantamnetpro.com/#publisher",
+      "name": "QuantamNetPro",
+      "url": "https://quantamnetpro.com/"
+    },
+    {
+      "@type": "Organization",
       "@id": "https://pencilart.quantamnetpro.com/#org",
       "name": "AnimeSketch",
       "url": "https://pencilart.quantamnetpro.com/",
-      "logo": "https://pencilart.quantamnetpro.com/assets/logo.webp"
+      "logo": "https://pencilart.quantamnetpro.com/assets/logo.webp",
+      "parentOrganization": {
+        "@id": "https://pencilart.quantamnetpro.com/#publisher"
+      }
     },
     {
       "@type": "WebSite",
@@ -45,9 +54,9 @@
       "url": "https://pencilart.quantamnetpro.com/",
       "name": "AnimeSketch — Anime Pencil Art 4K",
       "publisher": {
-        "@id": "https://pencilart.quantamnetpro.com/#org"
+        "@id": "https://pencilart.quantamnetpro.com/#publisher"
       },
-      "description": "Curated anime pencil art and graphite sketch collection in WebP & 4K upscaled resolution."
+      "description": "Curated anime pencil art and graphite sketch collection in WebP & 4K upscaled resolution. Powered by QuantamNetPro."
     },
     {
       "@type": "CollectionPage",
@@ -515,7 +524,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>AnimeSketch Anime Pencil Art Collection • Powered by WebP Lazy Loading &amp; 4K Upscaling</p>
+      <p>AnimeSketch Anime Pencil Art Collection • Powered by WebP Lazy Loading, 4K Upscaling &amp; QuantamNetPro</p>
     </div>
   </footer>
 

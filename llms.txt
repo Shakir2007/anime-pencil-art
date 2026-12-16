@@ -1,11 +1,12 @@
 # AnimeSketch — Anime Pencil Art 4K Collection
 
-> A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads.
+> A curated collection of traditional anime graphite and charcoal pencil art sketches, served in fast WebP format with 4K (3840px) upscaled downloads. Powered by QuantamNetPro.
 
 ## Website
 - Main Gallery: https://pencilart.quantamnetpro.com/
 - Sitemap: https://pencilart.quantamnetpro.com/sitemap.xml
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
+- Powered by: QuantamNetPro (https://quantamnetpro.com/)
 
 ## Featured Artworks (32)
 - Queen Medusa (BTTH) (Queen Medusa (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/queen-medusa-btth-mxocv731.webp
@@ -46,3 +47,4 @@
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
 - **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, queen medusa (btth), queen medusa (btth) pencil art, queen medusa (btth) sketch 4k, queen medusa (btth) pencil drawing, battle through the heavens, kakashi hatake, kakashi hatake pencil art, kakashi hatake sketch 4k, kakashi hatake pencil drawing, hinata hyūga, hinata hyūga pencil art, hinata hyūga sketch 4k, hinata hyūga pencil drawing, sasuke uchiha, sasuke uchiha pencil art, sasuke uchiha sketch 4k, sasuke uchiha pencil drawing, sakura haruno, sakura haruno pencil art, sakura haruno sketch 4k, sakura haruno pencil drawing, naruto uzumaki, naruto uzumaki pencil art, naruto uzumaki sketch 4k, naruto uzumaki pencil drawing
+- **Powered by**: QuantamNetPro
