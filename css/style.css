@@ -350,6 +350,14 @@ html, body {
   color: #111318;
 }
 
+.page-ellipsis {
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: 0.1em;
+  padding: 0 6px;
+  user-select: none;
+}
+
 @media (max-width: 640px) {
   .footer-inner {
     justify-content: center;
