@@ -8,7 +8,11 @@
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
 - Powered by: QuantamNetPro (https://quantamnetpro.com/)
 
-## Featured Artworks (63)
+## Featured Artworks (67)
+- Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg7830.webp
+- Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg6rlf.webp
+- Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg66de.webp
+- Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg5ozh.webp
 - Hai Bodong (Hai Bodong) — https://pencilart.quantamnetpro.com/assets/artworks/web/hai-bodong-mxqg2oud.webp
 - Hai Bodong (Hai Bodong) — https://pencilart.quantamnetpro.com/assets/artworks/web/hai-bodong-mxqg1yyj.webp
 - Xiao Xun'er (Xiao Xun'er) — https://pencilart.quantamnetpro.com/assets/artworks/web/xiao-xun-er-mxqfzfry.webp
@@ -77,5 +81,5 @@
 - **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
-- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, hai bodong, hai bodong pencil art, hai bodong sketch 4k, hai bodong pencil drawing, hai bodong ice emparor [battle through the heaven] (btth), xiao xun'er, xiao xun'er pencil art, xiao xun'er sketch 4k, xiao xun'er pencil drawing, gu xun'er battel throught the heaven (btth), xiao yi xian, xiao yi xian pencil art, xiao yi xian sketch 4k, xiao yi xian pencil drawing, little fairy doctor [battle through the heavens] (btth), xiao yan, xiao yan pencil art, xiao yan sketch 4k, xiao yan pencil drawing, battle through the heavens (btth), little xiao yan, little xiao yan pencil art, little xiao yan sketch 4k, little xiao yan pencil drawing, yao chen, yao chen pencil art, yao chen sketch 4k, yao chen / yao lao, yao chen / yao lao pencil drawing, yun yun, yun yun pencil art, yun yun sketch 4k, yun yun pencil drawing
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, yun shan, yun shan pencil art, yun shan sketch 4k, yun shan pencil drawing, misty cloud sect [battle through the heaven] (btth), hai bodong, hai bodong pencil art, hai bodong sketch 4k, hai bodong pencil drawing, hai bodong ice emparor [battle through the heaven] (btth), xiao xun'er, xiao xun'er pencil art, xiao xun'er sketch 4k, xiao xun'er pencil drawing, gu xun'er battel throught the heaven (btth), xiao yi xian, xiao yi xian pencil art, xiao yi xian sketch 4k, xiao yi xian pencil drawing, little fairy doctor [battle through the heavens] (btth), xiao yan, xiao yan pencil art, xiao yan sketch 4k, xiao yan pencil drawing, battle through the heavens (btth), little xiao yan, little xiao yan pencil art, little xiao yan sketch 4k, little xiao yan pencil drawing, yao chen, yao chen pencil art, yao chen sketch 4k, yao chen / yao lao
 - **Powered by**: QuantamNetPro
