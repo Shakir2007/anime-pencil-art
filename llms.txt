@@ -8,7 +8,25 @@
 - Artwork Manifest (JSON): https://pencilart.quantamnetpro.com/data/artworks.json
 - Powered by: QuantamNetPro (https://quantamnetpro.com/)
 
-## Featured Artworks (67)
+## Featured Artworks (85)
+- Xuan YiXuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yixuan-yi-mxuirii6.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuiqyep.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuiqgqf.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuipz87.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuipfrl.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuiouh5.webp
+- Xuan Yi (Xuan Yi (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/xuan-yi-mxuio6h0.webp
+- Zi Yan (Zi Yan (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuik0f9.webp
+- Zi Yan (Zi Yan (BTTH)) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuijfwr.webp
+- Zi Yan (Zi Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuiikpl.webp
+- Tsunade (Tsunade (Naruto)) — https://pencilart.quantamnetpro.com/assets/artworks/web/tsunade-mxuihto4.webp
+- Zi Yan (Zi Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuigwvj.webp
+- Zi Yan (Zi Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuiggyx.webp
+- Zi Yan (Zi Yan) — https://pencilart.quantamnetpro.com/assets/artworks/web/zi-yan-mxuifsjg.webp
+- Tsunade (Tsunade) — https://pencilart.quantamnetpro.com/assets/artworks/web/tsunade-mxuietxr.webp
+- Tsunade (Tsunade) — https://pencilart.quantamnetpro.com/assets/artworks/web/tsunade-mxuid4t9.webp
+- Tsunade (Tsunade) — https://pencilart.quantamnetpro.com/assets/artworks/web/tsunade-mxuickpa.webp
+- Tsunade (Tsunade (Naruto)) — https://pencilart.quantamnetpro.com/assets/artworks/web/tsunade-mxuibxmh.webp
 - Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg7830.webp
 - Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg6rlf.webp
 - Yun Shan (Yun Shan) — https://pencilart.quantamnetpro.com/assets/artworks/web/yun-shan-mxqg66de.webp
@@ -81,5 +99,5 @@
 - **Theme**: Anime pencil drawings, graphite character sketches, charcoal lineart, and cross-hatching studies.
 - **Image Format**: WebP for fast web viewing with lazy loading; 4K (3840px) upscaled WebP for free downloads.
 - **Viewer**: Blurred lightbox viewer supporting 2-finger pinch-to-zoom and 1-finger pan/swipe.
-- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, yun shan, yun shan pencil art, yun shan sketch 4k, yun shan pencil drawing, misty cloud sect [battle through the heaven] (btth), hai bodong, hai bodong pencil art, hai bodong sketch 4k, hai bodong pencil drawing, hai bodong ice emparor [battle through the heaven] (btth), xiao xun'er, xiao xun'er pencil art, xiao xun'er sketch 4k, xiao xun'er pencil drawing, gu xun'er battel throught the heaven (btth), xiao yi xian, xiao yi xian pencil art, xiao yi xian sketch 4k, xiao yi xian pencil drawing, little fairy doctor [battle through the heavens] (btth), xiao yan, xiao yan pencil art, xiao yan sketch 4k, xiao yan pencil drawing, battle through the heavens (btth), little xiao yan, little xiao yan pencil art, little xiao yan sketch 4k, little xiao yan pencil drawing, yao chen, yao chen pencil art, yao chen sketch 4k, yao chen / yao lao
+- **Keywords**: anime pencil art, anime pencil drawing, anime sketch 4k, graphite anime art, charcoal anime sketch, anime lineart, 4k anime wallpaper sketch, xuan yixuan yi, xuan yixuan yi pencil art, xuan yixuan yi sketch 4k, xuan yi (btth), xuan yi (btth) pencil drawing, xuan yi is one of the three association heads of the pill tower. battle through the heaven (btth), xuan yi, xuan yi pencil art, xuan yi sketch 4k, zi yan, zi yan pencil art, zi yan sketch 4k, zi yan (btth), zi yan (btth) pencil drawing, battle through the heavens, zi yan pencil drawing, battle through the heavens (btth), tsunade, tsunade pencil art, tsunade sketch 4k, tsunade (naruto), tsunade (naruto) pencil drawing, tsunade pencil drawing, naruto, yun shan, yun shan pencil art, yun shan sketch 4k, yun shan pencil drawing, misty cloud sect [battle through the heaven] (btth), hai bodong, hai bodong pencil art, hai bodong sketch 4k, hai bodong pencil drawing
 - **Powered by**: QuantamNetPro
